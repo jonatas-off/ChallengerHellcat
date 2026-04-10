@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Challenger Hellcat</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./logo/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./logo/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./logo/favicon-16x16.png">
+  <link rel="manifest" href="./logo/site.webmanifest">
+  </head>
+  <body>
+    <section id="models">
+      <nav>
+        <header>CHALLENGER</header>
+        <ul>
+          <li><a href="#models" class="active">MODELS</a></li>
+          <li><a href="#performance">PERFORMANCE</a></li>
+          <li><a href="#gallery">GALLERY</a></li>
+          <li><a href="#specs">SPECS</a></li>
+        </ul>
+        <a href="#footer" class="cta">Drive now</a>
+        
+        <button onclick="abrirMenu();" id="menu-hamburguer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path fill="#c2121e" d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z"/></svg></button>
+      </nav>
+      
+      <div id="menu-content">
+          <ul>
+            <li><a onclick="fecharModal();" href="#models" class="active">MODELS</a></li>
+            <li><a onclick="fecharModal();" href="#performance">PERFORMANCE</a></li>
+            <li><a onclick="fecharModal();" href="#gallery">GALLERY</a></li>
+            <li><a onclick="fecharModal();" href="#specs">SPECS</a></li>
+          </ul>
+          <a onclick="fecharModal();" href="#footer" class="cta">Drive now</a>
+      </div>
+      
+      <div class="hero-content">
+        <p>THE ICON REBORN</p>
+        <h1>CHALLENGER HELLCAT</h1>
+        <div>
+          <a href="#" class="cta">DRIVE THE LEGEND</a>
+          <div class="verticalBorder">
+            <p>
+              797 HP <br />
+              <span>SRT® REDEYE HEMI®</span>
+            </p>
+            <p>
+              3.4s <br />
+              <span>0-60 MPH SPRINT</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="performance">
+      <div class="performance-main">
+        <div class="performance-content">
+          <h3>V8</h3>
+          <h2>RAW MUSCLE <em>HERITAGE</em></h2>
+          <p>
+            The Supercharged 6.2L High-Output HEMI® V8 engine is the heart of
+            the Dodge Challenger Hellcat. Carrying the torch of American muscle
+            heritage, it features a 2.7L supercharger and high-strength forged
+            internals designed for extreme performance.
+          </p>
+          <div class="performance-card-container">
+            <div class="card" style="border-left: solid 4px #c2121E">
+              <img src="./assets/Icon-1.svg" alt="Decorative icon" />
+              <p>203 MPH<span>TOP TRACK SPEED</span></p>
+            </div>
+            <div class="card">
+              <img src="./assets/Icon.svg" alt="Decorative icon" />
+              <p>707 LB-FT<span>TORQUE CAPACITY</span></p>
+            </div>
+          </div>
+        </div>
+        <div class="performance-img">
+          <img src="./assets/motor.png" alt="Motor Challenger Hellcat" />
+          <div class="img-bg"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="gallery-title">
+        <h2>A COCKPIT BUILT FOR SPEED</h2>
+        <div class="bar"></div>
+      </div>
+      <img src="./assets/cockpit.png" alt="cockpit">
+    </section>
+
+    <section id="specs">
+      <div class="specs-main">
+        <div class="article1">
+          <h2>CHALLENGER SPECS</h2>
+          <p>Engineered for those who demand the pinnacle of
+          American Muscle. The Challenger SRT Hellcat
+          Widebody offers enhanced handling and a stance
+          that dominates any road.</p>
+          <a href="#">DOWNLOAD SPECS PDF</a>
+        </div>
+        <div class="article2">
+          <p>0.99G</p> <span>LATERAL GRIP</span>
+        </div>
+        <div class="article3">
+          <p>BREMBO®</p> <span>6-PISTON<br> PERFORMANCE</span>
+        </div>
+        <div class="article4">
+          <p>3.5"</p><span>WIDEBODY FLARE</span>
+        </div>
+        <div class="article5">
+          <p>RULE THE STREETS</p>
+        </div>
+        <div class="article6">
+          <p>8SPD</p> <span>TORQUEFLITE® TRANS</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="footer">
+      <div class="content">
+        <h2>JOIN THE BOTHERHOOD</h2>
+        <p>Get exclusive updates on the last of the HEMI® legends, Challenger track
+          event invitations, and first-look access to Dodge performance releases.</p>
+          <div class="inputs">
+            <input type="text" placeholder="EMAIL ADDRESS">
+            <button>SUBSCRIBE</button>
+          </div>
+      </div>
+    </section>
+    <footer>
+      <h3>DODGE CHALLENGER</h3>
+      <ul>
+        <li><a>PRIVACY POLICY</a></li>
+        <li><a>TERMS OF SERVICE</a></li>
+        <li><a>CONTACT</a></li>
+        <li><a>CAREERS</a></li>
+      </ul>
+      <p>© 2024 DODGE CHALLENGER PERFORMANCE. ALL RIGHTS RESERVED.</p>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
